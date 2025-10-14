@@ -1,0 +1,12 @@
+int teste(){
+  int a=0;
+  return a;
+}
+
+// valida contexto das variaveis
+int main(){
+	teste();
+	while(a<10){
+		a+=1;
+	}
+}

@@ -1,0 +1,11 @@
+int main(){
+	int a, b;
+	a = b = 0;
+	while (a < 10) {
+		a+=1;
+		if (a==2){ 
+			break;
+		}
+		b+=2;
+	}
+}
